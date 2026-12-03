@@ -4,7 +4,12 @@ MVP web del reto **"De los datos abiertos al MVP con IA"** (Cátedra Industria T
 
 - **URL pública:** https://incidentes-mde.vercel.app
 - **Video (2 min):** _pendiente_ (guion en [`GUION_VIDEO.md`](GUION_VIDEO.md))
-- **Equipo:** _Integrante 1 (Datos) · Integrante 2 (Producto) · Integrante 3 (Front) · Integrante 4 (Back) · Integrante 5 (Pitch y QA)_
+- **Equipo 13:**
+  - Juan Felipe Moreno Ruiz
+  - Juan Manuel Valencia Vergara
+  - Juan Sebastian Perez Coronado
+  - Sebastián Rodríguez Suarez
+  - Juan Andres Giraldo Restrepo
 
 ## Pregunta
 
