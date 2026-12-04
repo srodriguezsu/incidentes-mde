@@ -3,7 +3,7 @@
 MVP web del reto **"De los datos abiertos al MVP con IA"** (Cátedra Industria TI · UNAL Medellín).
 
 - **URL pública:** https://incidentes-mde.vercel.app
-- **Video (2 min):** _pendiente_ (guion en [`GUION_VIDEO.md`](GUION_VIDEO.md))
+- **Video (2 min):** https://youtu.be/ds-lfV8tBxo
 - **Equipo 13:**
   - Juan Felipe Moreno Ruiz
   - Juan Manuel Valencia Vergara
